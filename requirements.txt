@@ -1,0 +1,5 @@
+Flask
+instagrapi
+apscheduler
+requests
+python-dotenv
